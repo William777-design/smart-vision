@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smart Vision Eye Care</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Smart Vision Eye Care — comprehensive eye exams, contact lenses, pediatric eye care, and surgical consultations.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Smart Vision<span class="accent"> Eye Care</span></a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+      <nav id="primary-nav" class="primary-nav">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#testimonials">Testimonials</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Clear vision, healthier eyes.</h1>
+          <p>Comprehensive eye care using the latest technology — personalized for every family member.</p>
+          <a class="btn primary" href="#contact">Book an Appointment</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <!-- Simple SVG eye illustration -->
+          <svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="220" rx="12" fill="#EAF4FF"/>
+            <circle cx="160" cy="110" r="40" fill="#1E88FF"/>
+            <circle cx="160" cy="110" r="18" fill="#003E7E"/>
+            <path d="M20 110C60 50 120 50 160 110C200 170 260 170 300 110" stroke="#0B6CFF" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Smart Vision</h2>
+        <p>We provide advanced eye care services for patients of all ages. Our team focuses on preventive care, early diagnosis, and gentle treatment — all in a welcoming environment.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Comprehensive Eye Exams</h3>
+            <p>Full exams to assess vision and eye health using modern diagnostic tools.</p>
+          </article>
+          <article class="card">
+            <h3>Contact Lenses</h3>
+            <p>Fittings and follow-ups for soft and specialty lenses.</p>
+          </article>
+          <article class="card">
+            <h3>Pediatric Eye Care</h3>
+            <p>Kid-friendly exams and early intervention for visual development.</p>
+          </article>
+          <article class="card">
+            <h3>Surgical Consultation</h3>
+            <p>Pre- and post-operative care along with expert referrals when needed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2>What Patients Say</h2>
+        <div class="testimonial-list">
+          <blockquote class="testimonial">"Professional and friendly — my vision has never been better." <cite>— A. Patel</cite></blockquote>
+          <blockquote class="testimonial">"Excellent pediatric care — the kids feel comfortable here." <cite>— S. Kim</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact & Appointments</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form">
+            <label>Full name<input type="text" name="name" required></label>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Message<textarea name="message" rows="4" required></textarea></label>
+            <button class="btn primary" type="submit">Send Message</button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
+          <div class="contact-info">
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>Address:</strong> 123 Vision Way, City</p>
+            <p><strong>Hours:</strong> Mon–Fri 9am–5pm</p>
+            <a class="btn secondary" href="tel:5551234567">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Smart Vision Eye Care</p>
+      <div class="back-top"><a href="#home">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
